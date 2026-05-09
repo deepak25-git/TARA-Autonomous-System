@@ -1,32 +1,17 @@
-# TARA ADAS — Git Ignore
+# TARA ADAS - Git Ignore
 
-# Python
 __pycache__/
 *.py[cod]
-*.egg-info/
 venv/
 .venv/
-myenv/
-
-# TFLite models (too large for git — store separately or use Git LFS)
 *.tflite
-
-# Runtime output
 rpi/recordings/
-rpi/training/datasets/
 *.log
 *.csv
-
-# OS / IDE
-.DS_Store
-Thumbs.db
 .vscode/
 .idea/
-
-# Large binary / media files
+build/
 *.pdf
 *.mp4
 *.avi
-
-# Large GIF (>100 MB � host externally)
 *.gif
