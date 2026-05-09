@@ -15,7 +15,7 @@
 > [!NOTE]
 > Before running on real hardware, validate the ADAS logic entirely in software using the CARLA simulator.
 > The companion simulation repository is available at:
-> **[rushikesh-D69/TARA-Tracking_Adaptive_Road_Autonomous_Car](https://github.com/rushikesh-D69/TARA-Tracking_Adaptive_Road_Autonomous_Car)**
+> **[deepak25-git/TARA-Tracking_Adaptive_Road_Autonomous_Car](https://github.com/deepak25-git/TARA-Tracking_Adaptive_Road_Autonomous_Car)**
 >
 > The simulation runs the same decision stack (lane detection, TSR, ACC, TLR) inside CARLA's photorealistic environment, letting you tune parameters before deploying to real hardware. **This repository is the real hardware deployment.**
 
@@ -422,7 +422,7 @@ Every 4-frame cycle at 25 fps = one cycle every ~160 ms:
 │  STOP:  Ctrl+C                                               │
 │                                                              │
 │  SIMULATION:                                                 │
-│    github.com/rushikesh-D69/                                 │
+│    github.com/deepak25-git/                                 │
 │    TARA-Tracking_Adaptive_Road_Autonomous_Car                │
 │                                                              │
 └──────────────────────────────────────────────────────────────┘

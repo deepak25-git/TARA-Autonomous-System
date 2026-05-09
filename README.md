@@ -24,7 +24,7 @@
 
 Before deploying to real hardware, validate the full ADAS decision stack inside the CARLA photorealistic simulator:
 
-**[rushikesh-D69/TARA-Tracking_Adaptive_Road_Autonomous_Car](https://github.com/rushikesh-D69/TARA-Tracking_Adaptive_Road_Autonomous_Car)**
+**[deepak25-git/TARA-Tracking_Adaptive_Road_Autonomous_Car](https://github.com/deepak25-git/TARA-Tracking_Adaptive_Road_Autonomous_Car)**
 
 The simulation repo runs the same lane detection, TSR, ACC, and TLR pipeline inside CARLA, allowing parameter tuning before physical deployment. **This repository is the real hardware deployment.**
 
@@ -106,7 +106,7 @@ TARA/
 
 ```bash
 # 1. Clone and enter the repo
-git clone https://github.com/rushikesh-D69/TARA-Hardware.git
+git clone https://github.com/deepak25-git/TARA-Hardware.git
 cd TARA
 
 # 2. Install Python dependencies on the Raspberry Pi
